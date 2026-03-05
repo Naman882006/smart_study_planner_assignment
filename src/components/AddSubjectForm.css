@@ -1,0 +1,64 @@
+.add-subject-card {
+    margin-bottom: var(--spacing-xl);
+}
+
+.add-subject-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-md);
+    color: var(--color-text);
+}
+
+.add-subject-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.subject-input {
+    width: 100%;
+}
+
+.color-picker {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.color-label {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+}
+
+.color-options {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.color-btn {
+    width: 24px;
+    height: 24px;
+    border-radius: var(--radius-full);
+    border: 2px solid transparent;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.color-btn:hover {
+    transform: scale(1.1);
+}
+
+.color-btn.selected {
+    border-color: var(--color-text);
+    transform: scale(1.1);
+}
+
+@media (min-width: 640px) {
+    .add-subject-form {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .subject-input {
+        flex: 1;
+    }
+}
